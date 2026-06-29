@@ -6,11 +6,10 @@ E-commerce ecológico full-stack: **React (Vite)** + **Spring Boot** + **MySQL**
 
 | Nombre | Legajo |
 |---|---|
-| Integrante 1 | — |
-| Integrante 2 | — |
-| Integrante 3 | — |
-
-> Completar con los datos reales del grupo antes de entregar.
+| Reviglio Nicolás | SOF02321 |
+| Garzón Quintana Conrado | SOF02053 |
+| Figueroa Joaquín | SOF02308 |
+| Pidoux Suppo Felipe | SOF021337 |
 
 ## Arquitectura
 
@@ -88,6 +87,7 @@ Abrí **http://localhost:5173**. El backend tiene que estar corriendo para que e
 
 - [Informe técnico final](docs/INFORME-TECNICO-FINAL.md)
 - [Informe Semana 1 — backend](docs/INFORME-TECNICO-SEMANA1.md)
+- [Reflexiones individuales](docs/REFLEXIONES-INDIVIDUALES.md)
 
 ## Checklist de entrega
 
@@ -98,6 +98,6 @@ Abrí **http://localhost:5173**. El backend tiene que estar corriendo para que e
 - [x] README con instrucciones de backend y frontend
 - [x] Colección Postman
 - [ ] Video demo (máx. 3 min) — guion en el informe final
-- [ ] Tabla de integrantes con nombres y legajos reales
-- [ ] Reflexión individual de cada integrante (1 carilla c/u)
+- [x] Tabla de integrantes con nombres y legajos
+- [x] Reflexión individual de cada integrante (1 carilla c/u)
 - [ ] Exportar informe a PDF y subir a GitHub o entregar `.zip`

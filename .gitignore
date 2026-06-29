@@ -1,0 +1,20 @@
+# Backend
+api/target/
+api/apache-maven-*/
+api/maven-truststore.jks
+
+# Frontend
+web/node_modules/
+web/dist/
+web/.env
+web/.env.local
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
